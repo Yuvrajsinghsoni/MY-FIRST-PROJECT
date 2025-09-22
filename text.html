@@ -3,22 +3,228 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio</title>
+    <title>My Portfolio</title>
+    <style>
+        /* Basic Styling for the page */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        /* Styling for headings */
+        h1, h2 {
+            color: #0056b3;
+        }
+
+        h1 {
+            text-align: center;
+            border-bottom: 2px solid #f4f4f4;
+            padding-bottom: 10px;
+        }
+
+        /* Styling for different sections */
+        section {
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        /* Styling for the education table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #0056b3;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        /* Styling for the contact form */
+        form {
+            margin-top: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="tel"],
+        input[type="email"],
+        input[type="date"],
+        input[type="number"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Ensures padding doesn't affect width */
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        
+        button {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+    </style>
 </head>
 <body>
 
-    <h1>About Myself</h1>
-    <p>
-        I am xyz. I have a high passion for tech and artificial intelligence and its applications. I'm currently an undergraduate student at K.R. Mangalam University, pursuing my Bachelor's degree in Computer Science. I'm also well-versed in my favorable domain of AI, Data Science, and Machine Learning applications.
-    </p>
+    <div class="container">
+        
+        <header>
+            <h1>My Portfolio</h1>
+        </header>
 
-    <h2>Professional Life</h2>
-    <ol>
-        <li>10th Grade: 98% - <a href="https://www.gyandevi.com/sec-10/">Gyan Devi Senior Secondary School</a></li>
-        <li>12th Grade: 90% - <a href="https://images.uniapply.com/uploads/college/image/500/2590/Gyan_Devi_Senior_Secondary_School_Sector_10_81_Building_1.jpg">
-            </a></li>
-        <li>B.Tech CSE: 9.80 CGPA</li>
-    </ol>
-    
+        <section id="introduction">
+            <h2><ins>Introduction</ins></h2>
+            <p>
+                Hello, it's nice to meet you. I am Yuvraj Singh, a soul with a huge passion in pushing myself to the utmost best version of myself. Right now I may be a beginner like the rest of you all but I believe I can surpass the boundary of illusion that is surrounding us all. I am technically and technologically aware of the unspiring growth rate at which AI is growing and I can see myself at the mountain top of my career which I dream so.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>API</li>
+                <li>GIBSS</li>
+                <li>Python</li>
+                <li>Angular</li>
+                <li>HTML</li>
+                <li>JS</li>
+                <li>Langchain</li>
+                <li>Linux</li>
+            </ul>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Class</th>
+                        <th>Institute/School</th>
+                        <th>Performance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Class X</td>
+                        <td>Gyan devi Sr. Sc School</td>
+                        <td>91%</td>
+                    </tr>
+                    <tr>
+                        <td>Class XII</td>
+                        <td>Gyan devi Sr. Sc School</td>
+                        <td>98%</td>
+                    </tr>
+                    <tr>
+                        <td>B.Tech CSE</td>
+                        <td>VK Mangalam University</td>
+                        <td>9.87 OGPA</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <section id="hobbies">
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Reading books</li>
+                <li>Playing cricket</li>
+                <li>Travelling solo</li>
+                <li>Visiting Orphanage</li>
+            </ul>
+        </section>
+
+        <section id="contact-form">
+            <h2>Leave a Review</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="username">User Name:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact">Contact No:</label>
+                    <input type="tel" id="contact" name="contact">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob">
+                </div>
+                <div class="form-group">
+                    <label for="rating">Rating (1-5):</label>
+                    <input type="number" id="rating" name="rating" min="1" max="5">
+                </div>
+                <div class="form-group">
+                    <label for="review">Review:</label>
+                    <textarea id="review" name="review" required></textarea>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </div>
+
 </body>
 </html>
+
+
