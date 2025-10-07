@@ -1,2 +1,2 @@
 # MY-FIRST-PROJECT
-its about personal portfolio i am creating using html , css.
+successfuly developed my personal portfolio using HTML and CSS.
